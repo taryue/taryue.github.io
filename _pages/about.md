@@ -14,7 +14,7 @@ redirect_from:
 * My research program develops statistical and computational frameworks for systems biology that uncover these interactions and translate high-dimensional multi-omics data into biologically and clinically meaningful insights.
 * Prior to joining CU Anschutz, I was an assistant professor at Arizona State University. 
 I worked as a post-doctoral fellow at the University of Washington with [Prof. Ali Shojaie](http://faculty.washington.edu/interestedashojaie/index.html) and at the Fred Hutchinson Cancer Center with [Prof. Jing Ma](http://drjingma.com).
-I also collaborate closely with [Dr. Tim Randolph's lab](https://research.fhcrc.org/randolph/en/research-overview.html) at Fred Hutch. I obtained my PhD in Biostatistics from the University of North Carolina at Chapel Hill. 
+I also collaborate closely with [Dr. Tim Randolph's lab](https://research.fhcrc.org/randolph/en/research-overview.html) at Fred Hutch. I earned my Ph.D. in Biostatistics from the University of North Carolina at Chapel Hill and my bachelor's degree in Statistics from the University of Science and Technology of China.
 
 
 
