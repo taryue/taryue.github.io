@@ -10,7 +10,7 @@ redirect_from:
 
 
 # Yue Wang (汪越)	
-* I am currently an assistant professor in the Department of Biostatistics & Informatics and the Center for Innovative Design and Analysis at the University of Colorado Anschutz Medical Campus. I am also a Full Member of the Cancer Prevention and Control Program at the University of Colorado Cancer Center.
+* I am currently an assistant professor in the Department of Biostatistics & Informatics and the Center for Innovative Design and Analysis at the University of Colorado Anschutz Medical Campus. I am also a Full Member of the Cancer Prevention and Control Program at the University of Colorado Cancer Center. I am an associate editor for Biometrics and a guest editor for PLOS Computational Biology. 
 * My research program develops statistical and computational frameworks for systems biology that uncover these interactions and translate high-dimensional multi-omics data into biologically and clinically meaningful insights.
 * Prior to joining CU Anschutz, I was an assistant professor at Arizona State University. 
 I worked as a post-doctoral fellow at the University of Washington with [Prof. Ali Shojaie](http://faculty.washington.edu/interestedashojaie/index.html) and at the Fred Hutchinson Cancer Center with [Prof. Jing Ma](http://drjingma.com).
